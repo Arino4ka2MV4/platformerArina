@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canvas Platformer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="game-title">🕹 Canvas Platformer</h1>
+    <div class="game-panel">
+      <div class="hud">
+        <span id="score">Score: 0</span>
+        <span id="lives">Lives: 3</span>
+        <span id="level">Level: 1</span>
+        <span id="highscore">High: 0</span>
+        <span id="wave">Wave: 1</span>
+      </div>
+      <canvas id="gameCanvas" width="900" height="500"></canvas>
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="restartBtn">Restart</button>
+        <select id="modeSelect">
+          <option value="levels">Levels Mode</option>
+          <option value="infinite">Infinity Mode</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Информация о режимах -->
+    <div class="game-info">
+      <div class="info-section">
+        <h3>🎮 Режимы игры</h3>
+        <div class="game-modes">
+          <div class="mode-item">
+            <h4>🏁 Levels Mode</h4>
+            <p>Пройти 3 заранее созданных уровня</p>
+            <ul>
+              <li>3 уникальных уровня</li>
+              <li>Фиксированная сложность</li>
+              <li>Завершение после 3 уровня</li>
+            </ul>
+          </div>
+          <div class="mode-item">
+            <h4>♾️ Infinity Mode</h4>
+            <p>Бесконечные волны с увеличивающейся сложностью</p>
+            <ul>
+              <li>Случайная генерация уровней</li>
+              <li>Увеличивающаяся сложность</li>
+              <li>Бесконечный игровой процесс</li>
+              <li>Новые враги каждый 5 уровень</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-section">
+        <h3>🎯 Управление</h3>
+        <div class="controls">
+          <div class="control-item">
+            <span class="key">A / ←</span>
+            <span class="action">Движение влево</span>
+          </div>
+          <div class="control-item">
+            <span class="key">D / →</span>
+            <span class="action">Движение вправо</span>
+          </div>
+          <div class="control-item">
+            <span class="key">SPACE / W / ↑</span>
+            <span class="action">Прыжок</span>
+          </div>
+          <div class="control-item">
+            <span class="key">ENTER</span>
+            <span class="action">Запуск игры</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
